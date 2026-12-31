@@ -234,6 +234,30 @@
       .tag-guess { background: var(--guess-soft); color: var(--guess); }
       .tag-semi { background: var(--accent-soft); color: var(--accent); }
 
+      /* ---------- Seat table ---------- */
+      .seat-table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 14.5px; }
+      .seat-table th, .seat-table td {
+        padding: 8px 10px; text-align: left; vertical-align: top;
+        border-bottom: 1px solid var(--line);
+      }
+      .seat-table thead th {
+        font-size: 12.5px; letter-spacing: .08em; color: var(--muted);
+        border-bottom: 2px solid var(--line);
+      }
+      .seat-table td.seat { font-weight: 900; color: var(--accent); white-space: nowrap; }
+      .seat-table td.name { font-weight: 700; white-space: nowrap; }
+      .seat-table td.title { font-weight: 700; }
+      .seat-table td.sym { color: var(--muted); white-space: nowrap; }
+      .seat-table tbody tr.throne td { background: var(--accent-soft); }
+      @media (max-width: 640px) {
+        .seat-table { font-size: 14px; }
+        .seat-table thead { display: none; }
+        .seat-table, .seat-table tbody { display: block; }
+        .seat-table tr { display: block; padding: 9px 2px; border-bottom: 1px solid var(--line); }
+        .seat-table td { display: inline-block; border-bottom: none; padding: 0 10px 0 0; }
+        .seat-table td:last-child { padding-right: 0; }
+      }
+
       /* ---------- Tier diagram ---------- */
       .tiers { display: grid; gap: 0; margin: 6px 0 20px; }
       .tier {
@@ -497,6 +521,10 @@
           <article class="entry" data-status="fixed">
             <h4>作品群の関係 <span class="tag tag-fixed">確定</span></h4>
             <p>『光と傲慢』『3-Sync』『RAB!T』等は、同じ上位存在管理下の世界の作品群。共有されるのは世界の体系そのものであり、作品を越えたキャラクターや事件のクロスオーバーはしない。</p>
+          </article>
+          <article class="entry" data-status="fixed">
+            <h4>クロスオーバー <span class="tag tag-fixed">確定</span></h4>
+            <p>共有されるのは世界の体系そのものが基本だが、作品をまたぐクロスオーバーはある【確定／姫決定 2026-12-31】。作品群は同じ歴史の流れ（前史と後史）で繋がっており、既に記録されている繋がりとして：ノエル（トライオーダー）が後の時代に幼い花菱六花（RAB!T）と出会い『先生』と呼ばれ、ノエルの同期思想が後の3-Sync世界の同期思想の源になる。大きな流れは ノエル → 六花 → RAB!T → 上位存在ミミの介入と追放 → 3-Sync。新しいクロスオーバーの組み合わせを助手が勝手に作ることはしない（姫が示したものだけを設定にする）。</p>
           </article>
           <article class="entry" data-status="fixed">
             <h4>この資料の区分</h4>
@@ -1088,6 +1116,31 @@
             <article class="entry" data-status="fixed">
               <h4>十騎と正規軍 <span class="tag tag-fixed">確定</span></h4>
               <p>たまに起きる上位存在を相手にするのが軍で、アヴァロニアの正規アブストラクターは6万3000人。ノエルは規格外で、1人で並みの上位存在1体と戦える、普通ではありえないアブストラクター。アヴァロニアには他に9人の規格外が存在し、規格外は計10人。この10人の別称は「十騎」。ツムギとイヴも強いが、今はまだ規格外には遠い。終盤で到達する。</p>
+            </article>
+            <article class="entry" data-status="fixed">
+              <h4>十騎の円卓席表 <span class="tag tag-fixed">確定</span></h4>
+              <p>十騎の称号は円卓モチーフで揃える。席表は次の通り。</p>
+              <table class="seat-table">
+                <thead>
+                  <tr><th scope="col">席次</th><th scope="col">継承名</th><th scope="col">称号</th><th scope="col">象徴</th></tr>
+                </thead>
+                <tbody>
+                  <tr class="throne"><td class="seat">王座</td><td class="name">アーサー</td><td class="title">《約束の王》</td><td class="sym">統率・王権</td></tr>
+                  <tr><td class="seat">第一席</td><td class="name">ランスロット</td><td class="title">《湖光の剣聖》</td><td class="sym">武勇・背信</td></tr>
+                  <tr><td class="seat">第二席</td><td class="name">ガウェイン</td><td class="title">《不滅の太陽》</td><td class="sym">忠義・栄光</td></tr>
+                  <tr><td class="seat">第三席</td><td class="name">ガラハッド</td><td class="title">《無垢なる聖杯》</td><td class="sym">純潔・神聖</td></tr>
+                  <tr><td class="seat">第四席</td><td class="name">トリスタン</td><td class="title">《悲恋の奏者》</td><td class="sym">愛・悲哀</td></tr>
+                  <tr><td class="seat">第五席</td><td class="name">パーシヴァル</td><td class="title">《真理の探究者》</td><td class="sym">探求・慈悲</td></tr>
+                  <tr><td class="seat">第六席</td><td class="name">ボールス</td><td class="title">《不屈の誓約》</td><td class="sym">信仰・忍耐</td></tr>
+                  <tr><td class="seat">第七席</td><td class="name">ベディヴィア</td><td class="title">《最果ての忠臣》</td><td class="sym">献身・終焉</td></tr>
+                  <tr><td class="seat">第八席</td><td class="name">ガレス</td><td class="title">《白銀の美手》</td><td class="sym">温厚・高潔</td></tr>
+                  <tr><td class="seat">第九席</td><td class="name">ケイ</td><td class="title">《王庭の守護者》</td><td class="sym">規律・責務</td></tr>
+                  <tr><td class="seat">第十席</td><td class="name">ユーウェイン</td><td class="title">《獅子の咆哮》</td><td class="sym">勇気・友誼</td></tr>
+                  <tr><td class="seat">第十一席</td><td class="name">ラモラック</td><td class="title">《荒狂う戦神》</td><td class="sym">剛勇・闘争</td></tr>
+                  <tr><td class="seat">第十二席</td><td class="name">モードレッド</td><td class="title">《王殺しの逆星》</td><td class="sym">反逆・破滅</td></tr>
+                </tbody>
+              </table>
+              <p>注記：現在の十騎は10人である。第十一席・第十二席に就く「あと2人」はツムギとイヴで、2人は終盤で規格外に到達する。ツムギとイヴのどちらの席が第十一席／第十二席かは未確定。王座アーサーを誰が担うか（空席か否か含む）、およびノエルがどの席かを含む他の席の人物割り当ては未確定であり、特定・断定しない。</p>
             </article>
             <article class="entry" data-status="open">
               <h4>アヴァロニアの存在と結末 <span class="tag tag-open">未確定</span></h4>
